@@ -1,10 +1,10 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $packageName = 'goreleaser'
-$url32       = 'https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Windows_i386.zip'
-$url64       = 'https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Windows_x86_64.zip'
-$checksum32  = '43d98e7dfdc4ca572f0264167ad4e2304d834d3869c7b48e1d7897f11fd4d499'
-$checksum64  = 'ef69177888fd7f4048a101f3cca8cc62a56b05b246201798fca5214304ba693d'
+$url32       = 'https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_Windows_i386.zip'
+$url64       = 'https://github.com/goreleaser/goreleaser/releases/download/v2.20.4/goreleaser_Windows_x86_64.zip'
+$checksum32  = 'f9512350b15894cd09a12769b64d2a767fd4fee14185096ef1675bbd13102415'
+$checksum64  = '3b5e25996943988bf3046cc040876783f640f0ba98ae1a1abb1efd71845a1e03'
 
 $packageArgs = @{
   packageName    = $packageName
