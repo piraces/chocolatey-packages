@@ -8,8 +8,8 @@ $BinDir = if ($FlyInstall) {
 }
 
 $packageName = 'flyctl'
-$url64       = 'https://github.com/superfly/flyctl/releases/download/v0.5.29/flyctl_0.5.29_Windows_x86_64.zip'
-$checksum64  = '62785212b333e7c29800ac5ef51ec45691e0e8251360a86a139fba8eb2b8c714'
+$url64       = 'https://github.com/superfly/flyctl/releases/download/v0.5.30/flyctl_0.5.30_Windows_x86_64.zip'
+$checksum64  = 'eb65fab94f4ca12c6f0b2679efe6b33e5490a0d1c1cf668448cd79f0e00dc583'
 
 $packageArgs = @{
   packageName    = $packageName
