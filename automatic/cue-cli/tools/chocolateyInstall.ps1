@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $packageName = 'cue-cli'
-$url64       = 'https://github.com/cue-lang/cue/releases/download/v0.18.0/cue_v0.18.0_windows_amd64.zip'
-$checksum64  = 'c2b17fc673b1395704cf4db657327c5f9da831edab5164531ec315ba05bb95b4'
+$url64       = 'https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_windows_amd64.zip'
+$checksum64  = '90e90e51bdfdaa55922071b0df2ca40b9cef9f8b72d3e803c711b0b1368465e5'
 
 $packageArgs = @{
   packageName    = $packageName
