@@ -1,10 +1,10 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $packageName = 'aztfexport'
-$url32       = 'https://github.com/Azure/aztfexport/releases/download/v0.21.0/aztfexport_v0.21.0_windows_386.zip'
-$url64       = 'https://github.com/Azure/aztfexport/releases/download/v0.21.0/aztfexport_v0.21.0_windows_amd64.zip'
-$checksum32  = '0b8a9e782095ba57dff5c6f0607a942910b261c181488d62e7206925d4a47b4f'
-$checksum64  = '81e08a53ca18a1e35a00da0e0209259cc2ad678bf61384e03dece7b908adc0e0'
+$url32       = 'https://github.com/Azure/aztfexport/releases/download/v0.21.1/aztfexport_v0.21.1_windows_386.zip'
+$url64       = 'https://github.com/Azure/aztfexport/releases/download/v0.21.1/aztfexport_v0.21.1_windows_amd64.zip'
+$checksum32  = '13bfea9323df72a2c7c1d134f4bdbe0a6f8c80e752919e830d6742105d49e4b3'
+$checksum64  = '4d50ec83f3031b5afac1d94a32c61510a09ba86d15102b76da2064b64fc2806b'
 
 $packageArgs = @{
   packageName    = $packageName
