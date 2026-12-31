@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $packageName = 'dagger'
-$url64       = 'https://dl.dagger.io/dagger/releases/1.0.0/dagger_v1.0.0_windows_amd64.zip'
-$checksum64  = '1906713a0aa3ed8ed44ddbeeea086215a1912df0b7ca2a8fdf887c443109d0fe'
+$url64       = 'https://dl.dagger.io/dagger/releases/1.0.1/dagger_v1.0.1_windows_amd64.zip'
+$checksum64  = '6da4d1c50e4db4a5d10f6572fba7572b7bc9a18a379cd905b99193960ee8b0a7'
 
 $packageArgs = @{
   packageName    = $packageName
